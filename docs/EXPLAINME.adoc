@@ -114,9 +114,10 @@ function, and that this package's names mean what the Agda names mean. The
 hash turns any upstream change into a visible test failure instead of a silent
 drift.
 
-Status:: the fixture currently comes from commit `4ee1d6f` on the
-`feat/phase3-harness` branch of `residual-evidence-types`, which is not yet
-merged. It will be re-pinned to `main` once it is.
+Status:: the fixture comes from commit `6f94640` on the `main` branch of
+`residual-evidence-types` (the full hash is in
+`test/cases/zz_correspondence.jl`). It replaces the earlier source, commit
+`4ee1d6f` on `feat/phase3-harness`, which no longer resolves.
 
 == What a result means
 
