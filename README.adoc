@@ -50,7 +50,8 @@ using Pkg
 Pkg.add(url = "https://github.com/hyperpolymath/ResidualEvidenceTypes.jl")
 ----
 
-Julia 1.9 or later. The package has no dependencies.
+Julia 1.10 or later. The package has no dependencies. It is not yet in the
+General registry; once it is, `Pkg.add("ResidualEvidenceTypes")` will work.
 
 == Quick start
 
