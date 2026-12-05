@@ -80,7 +80,7 @@ workflows:
     '.github/workflows/scorecard.yml':
         - 'hyperpolymath/standards@94572e612a7bf11f8e6343d19adadf17ef2a3de3'
     '.github/workflows/secret-scanner.yml':
-        - 'hyperpolymath/standards@94572e612a7bf11f8e6343d19adadf17ef2a3de3'
+        - 'metadatastician/standards@94572e612a7bf11f8e6343d19adadf17ef2a3de3'
     '.github/workflows/security-policy.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/sonarqube.yml':
@@ -209,6 +209,11 @@ dependencies:
         commit: 'sha1-da908477b5db94c10ffce8cfea9f2b3b9d5db687'
         owner_id: 53965732
         repo_id: 202020219
+    'metadatastician/standards@94572e612a7bf11f8e6343d19adadf17ef2a3de3':
+        ref: '94572e612a7bf11f8e6343d19adadf17ef2a3de3'
+        commit: 'sha1-94572e612a7bf11f8e6343d19adadf17ef2a3de3'
+        owner_id: 297579217
+        repo_id: 1116521501
     'oven-sh/setup-bun@v2.2.0':
         ref: 'v2.2.0'
         commit: 'sha1-0c5077e51419868618aeaa5fe8019c62421857d6'
