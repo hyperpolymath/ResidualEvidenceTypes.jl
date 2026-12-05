@@ -4,8 +4,8 @@
 # Row-for-row agreement with the table residual-evidence-types generates from
 # its explorer page, test/fixtures/ExplorerTable.agda.
 #
-# Fixture source: hyperpolymath/residual-evidence-types, branch
-# feat/phase3-harness, commit 4ee1d6f0e65b592a09501f5ed6a25f1ad49e9c10,
+# Fixture source: hyperpolymath/residual-evidence-types, branch main,
+# commit 6f94640d370f3470bfbc59f76fa233ee5e9f92b0,
 # file tests/correspondence/ExplorerTable.agda. Copied unedited; the sha256
 # below pins it. To update: copy the file again, then update the hash and the
 # commit named here in the same change.
@@ -13,7 +13,7 @@
 using SHA
 
 const FIXTURE = joinpath(@__DIR__, "..", "fixtures", "ExplorerTable.agda")
-const FIXTURE_SHA256 = "2baa79f2dd0ac98d0e92c92919e0f2aad07a9cb69c6f44712d2fc1b0dd452b86"
+const FIXTURE_SHA256 = "d6ee664fc0e78112d2b60bdd019f964a2dc098bf3cd74c0672e83c6ec1aedaea"
 
 # Agda.Builtin.Int spells n >= 0 as `pos n` and n < 0 as `negsuc (-n - 1)`.
 agda_int(tag, n) = tag == "pos" ? parse(Int, n) : -parse(Int, n) - 1
