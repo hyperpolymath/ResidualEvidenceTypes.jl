@@ -205,7 +205,7 @@ link:docs/EXPLAINME.adoc[docs/EXPLAINME.adoc].
 julia --project=. -e 'using Pkg; Pkg.test()'
 ----
 
-`Aqua.test_all` (11 checks) runs first, then 55 behaviour tests:
+`Aqua.test_all` (11 checks) runs first, then 67 behaviour tests:
 
 * the checker on a hand-sized case;
 * the explorer's five presets;
