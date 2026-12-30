@@ -49,7 +49,7 @@ workflows:
     '.github/workflows/labels.yml': []
     '.github/workflows/lock-sync-gate.yml': []
     '.github/workflows/main-estate-audit.yml':
-        - 'hyperpolymath/cicd-suite@55556cf5ba71ba744695861503c13148d3915a5d'
+        - 'hyperpolymath/proven-cicd-and-workflows@ccc291461f2a0eecc96112c186a6bcab8720341e'
     '.github/workflows/mirror.yml':
         - 'hyperpolymath/standards@94572e612a7bf11f8e6343d19adadf17ef2a3de3'
     '.github/workflows/ossf-best-practices.yml':
@@ -174,11 +174,6 @@ dependencies:
         commit: 'sha1-9f3ac506801e8cf9661c4418b85eac599d33e426'
         owner_id: 75048950
         repo_id: 623796603
-    'hyperpolymath/cicd-suite@55556cf5ba71ba744695861503c13148d3915a5d':
-        ref: '55556cf5ba71ba744695861503c13148d3915a5d'
-        commit: 'sha1-55556cf5ba71ba744695861503c13148d3915a5d'
-        owner_id: 6759885
-        repo_id: 1326697643
     'hyperpolymath/deed-ecosystem@main':
         ref: 'main'
         commit: 'sha1-eb89a3311e96835cdacad875e52118bed571880d'
@@ -189,6 +184,11 @@ dependencies:
         commit: 'sha1-89f3c2702f4f650a92aa7411502f38da06abd562'
         owner_id: 6759885
         repo_id: 1275650185
+    'hyperpolymath/proven-cicd-and-workflows@ccc291461f2a0eecc96112c186a6bcab8720341e':
+        ref: 'ccc291461f2a0eecc96112c186a6bcab8720341e'
+        commit: 'sha1-ccc291461f2a0eecc96112c186a6bcab8720341e'
+        owner_id: 6759885
+        repo_id: 1326697643
     'hyperpolymath/smtp-notify-action@v0.5.1':
         ref: 'v0.5.1'
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
